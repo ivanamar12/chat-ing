@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistente de Ingeniería de Software</title>
+    <!-- Fuente moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="avatar">🤖</div>
+            <div>
+                <h1>Ingeniero de Software AI</h1>
+                <p>Pregúntame sobre el documento de Ingeniería</p>
+            </div>
+        </header>
+        
+        <main class="chat-box" id="chat-box">
+            <div class="message bot-message">
+                <p>¡Hola! Soy tu tutor especializado en Ingeniería de Software basado en tu documento. ¿En qué te puedo ayudar hoy?</p>
+            </div>
+        </main>
+        
+        <form class="chat-input-area" id="chat-form">
+            <input type="text" id="user-input" placeholder="Escribe tu pregunta aquí..." autocomplete="off" required>
+            <button type="submit" id="send-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+        </form>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
